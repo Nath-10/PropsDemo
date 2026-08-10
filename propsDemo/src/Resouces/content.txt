@@ -1,0 +1,16 @@
+Phase 1: Building static websites using HTML, CSS & Bootstrap
+
+In this phase, you'll learn about the underlying structure of the web - HTML. You'll also learn how to apply styling to a website through CSS. To help you build websites faster and easier, you will learn the Bootstrap framework. Along the way, you'll also learn about VS Code editor and Chrome's Developer Tools.
+
+
+Phase 2: Learn coding with JavaScript
+
+JavaScript is among the most powerful and flexible programming languages of the web. It powers the dynamic behavior on most websites. In this phase of your course, you will learn programming fundamentals using the latest JavaScript syntax. The concepts covered in these lessons lay the foundation for using JavaScript in any environment.
+
+Phase 3: Node, Express, MySql and React.js
+
+React is a JavaScript library, developed in 2013 by Facebook. It is very popular and used on major sites including on Facebook, Netflix, Khan Academy and many others. In this phase, we will start from the fundamentals and go all the way up to building full applications with custom styling. Along the way, you'll also learn about npm, ES6, Node.js, Express and MySql.
+
+Phase 4: AI Powered Application Development
+
+In this phase, you’ll learn how to transform your full-stack applications into an intelligent, AI-powered tool. Along the way, you’ll learn how to structure API requests to AI models, handle responses, manage security, and integrate AI workflows into real-world applications.
